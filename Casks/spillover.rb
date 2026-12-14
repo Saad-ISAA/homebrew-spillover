@@ -2,8 +2,8 @@
 # dist/release/spillover.rb; copy that file to Casks/spillover.rb in the tap repository
 # (github.com/Saad-ISAA/homebrew-spillover).
 cask "spillover" do
-  version "0.1.27"
-  sha256 "c1c603aaceea864b134d1328f3ef0c5b7f643bbb67b7e20724007ac648a27b82"
+  version "0.1.28"
+  sha256 "347bcab46ba638cfc73fec3f9cfb5c324ef65c1f91803d714f55549a997d9299"
 
   url "https://github.com/Saad-ISAA/spillover/releases/download/v#{version}/Spillover-#{version}.dmg"
   name "Spillover"
